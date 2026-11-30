@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Endereço da API Spring Boot"
+        android:textColor="@color/on_surface"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Emulador Android: http://10.0.2.2:8080\nCelular físico: http://IP_DO_PC:8080\n(No emulador, localhost é convertido para 10.0.2.2 automaticamente)"
+        android:textColor="@color/on_surface_variant"
+        android:textSize="12sp" />
+
+    <EditText
+        android:id="@+id/etApiUrl"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bg_input_surface"
+        android:hint="http://10.0.2.2:8080"
+        android:inputType="textUri"
+        android:paddingHorizontal="12dp"
+        android:textColor="@color/on_surface"
+        android:textSize="13sp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnResetSeedData"
+        style="@style/Widget.Material3.Button.TonalButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Restaurar Dados de Exemplo (POST /reset)" />
+</LinearLayout>

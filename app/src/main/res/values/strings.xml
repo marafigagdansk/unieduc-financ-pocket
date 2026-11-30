@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Finanças Simples</string>
+    <string name="app_subtitle">Dashboard</string>
+    <string name="badge_pro">PRO</string>
+    <string name="welcome_title">Olá, investidor!</string>
+    <string name="balance_label">SALDO LÍQUIDO ATUAL</string>
+    <string name="balance_status">Disponível em conta corrente e reservas</string>
+    <string name="total_incomes">Total Entradas</string>
+    <string name="total_expenses">Total Gastos</string>
+    <string name="quick_entry_title">Lançamento Rápido</string>
+    <string name="quick_entry_badge">Modo Expresso</string>
+    <string name="type_expense">Despesa</string>
+    <string name="type_income">Entrada</string>
+    <string name="field_amount">Valor da Transação</string>
+    <string name="field_description">Descrição</string>
+    <string name="hint_description">Ex: Café da tarde, Salário…</string>
+    <string name="field_category">Categoria</string>
+    <string name="field_date">Data</string>
+    <string name="btn_add_transaction">Adicionar Lançamento</string>
+    <string name="chart_title">Gastos por Categoria</string>
+    <string name="history_title">Histórico</string>
+    <string name="search_hint">Buscar por título ou categoria…</string>
+    <string name="empty_title">Nenhuma transação encontrada</string>
+    <string name="empty_subtitle">Verifique a busca ou ajuste os filtros para ver lançamentos.</string>
+    <string name="api_error_title">Não foi possível conectar à API Spring Boot.</string>
+    <string name="btn_retry">Reconectar</string>
+    <string name="nav_home">Início</string>
+    <string name="nav_transactions">Transações</string>
+    <string name="nav_add">Lançar</string>
+    <string name="nav_reports">Relatórios</string>
+    <string name="nav_settings">Ajustes</string>
+</resources>

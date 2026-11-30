@@ -1,0 +1,30 @@
+# Arquivos locais e sensíveis
+/local.properties
+.env
+.env.*
+keystore.properties
+*.jks
+*.keystore
+google-services.json
+
+# Build e cache do Gradle / Android
+.gradle/
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# IDE (Android Studio / IntelliJ / VS Code)
+*.iml
+/.idea/
+/.vscode/
+*.hprof
+
+# Sistema operacional
+.DS_Store
+Thumbs.db

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta Stitch: Finanças Simples - Mobile -->
+    <color name="primary">#006948</color>
+    <color name="primary_container">#00855D</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_fixed_dim">#68DBA9</color>
+
+    <color name="secondary">#006C49</color>
+    <color name="secondary_container">#6CF8BB</color>
+    <color name="secondary_container_soft">#996CF8BB</color>
+    <color name="on_secondary_container">#00714D</color>
+
+    <color name="tertiary">#B90538</color>
+    <color name="tertiary_container">#DC2C4F</color>
+    <color name="on_tertiary">#FFFFFF</color>
+
+    <color name="error">#BA1A1A</color>
+    <color name="error_container">#FFDAD6</color>
+    <color name="error_container_soft">#99FFDAD6</color>
+    <color name="on_error_container">#93000A</color>
+
+    <color name="surface">#F8F9FF</color>
+    <color name="surface_container_lowest">#FFFFFF</color>
+    <color name="surface_container_low">#EFF4FF</color>
+    <color name="surface_container">#E5EEFF</color>
+    <color name="surface_container_high">#DCE9FF</color>
+
+    <color name="on_surface">#0B1C30</color>
+    <color name="on_surface_variant">#3D4A42</color>
+    <color name="outline">#6D7A72</color>
+    <color name="outline_variant">#BCCAC0</color>
+
+    <color name="inverse_surface">#213145</color>
+    <color name="inverse_on_surface">#EAF1FF</color>
+</resources>
