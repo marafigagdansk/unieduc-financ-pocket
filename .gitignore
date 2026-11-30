@@ -21,10 +21,18 @@ google-services.json
 
 # IDE (Android Studio / IntelliJ / VS Code)
 *.iml
+.gradle
+/local.properties
+/.idea
 /.idea/
 /.vscode/
 *.hprof
 
 # Sistema operacional
 .DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
 Thumbs.db
