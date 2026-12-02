@@ -3,7 +3,6 @@
     <string name="app_name">unieduc-financ</string>
     <string name="app_subtitle">Dashboard</string>
     <string name="badge_pro">PRO</string>
-    <string name="welcome_title">Olá, investidor!</string>
     <string name="balance_label">SALDO LÍQUIDO ATUAL</string>
     <string name="balance_status">Disponível em conta corrente e reservas</string>
     <string name="total_incomes">Total Entradas</string>
