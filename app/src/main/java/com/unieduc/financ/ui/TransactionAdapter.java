@@ -1,4 +1,4 @@
-package com.unieduc.financaspocket.ui;
+package com.unieduc.financ.ui;
 
 import android.content.Context;
 import android.view.LayoutInflater;
@@ -13,9 +13,9 @@ import androidx.annotation.NonNull;
 import androidx.core.content.ContextCompat;
 import androidx.recyclerview.widget.RecyclerView;
 
-import com.unieduc.financaspocket.R;
-import com.unieduc.financaspocket.model.Transaction;
-import com.unieduc.financaspocket.util.FinanceUtils;
+import com.unieduc.financ.R;
+import com.unieduc.financ.model.Transaction;
+import com.unieduc.financ.util.FinanceUtils;
 
 import java.util.ArrayList;
 import java.util.List;

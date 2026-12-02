@@ -1,4 +1,4 @@
-package com.unieduc.financaspocket.ui;
+package com.unieduc.financ.ui;
 
 import android.content.Context;
 import android.graphics.Canvas;
@@ -10,8 +10,8 @@ import android.view.View;
 
 import androidx.annotation.Nullable;
 
-import com.unieduc.financaspocket.model.CategorySummary;
-import com.unieduc.financaspocket.util.FinanceUtils;
+import com.unieduc.financ.model.CategorySummary;
+import com.unieduc.financ.util.FinanceUtils;
 
 import java.util.ArrayList;
 import java.util.List;

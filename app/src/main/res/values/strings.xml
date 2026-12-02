@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Finanças Simples</string>
+    <string name="app_name">unieduc-financ</string>
     <string name="app_subtitle">Dashboard</string>
     <string name="badge_pro">PRO</string>
     <string name="welcome_title">Olá, investidor!</string>

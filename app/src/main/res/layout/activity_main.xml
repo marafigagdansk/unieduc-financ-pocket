@@ -705,7 +705,7 @@
                                 android:textSize="11sp" />
                         </LinearLayout>
 
-                        <com.unieduc.financaspocket.ui.DonutChartView
+                        <com.unieduc.financ.ui.DonutChartView
                             android:id="@+id/donutChartView"
                             android:layout_width="190dp"
                             android:layout_height="190dp"

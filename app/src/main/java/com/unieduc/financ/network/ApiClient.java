@@ -1,4 +1,4 @@
-package com.unieduc.financaspocket.network;
+package com.unieduc.financ.network;
 
 import android.content.Context;
 import android.content.SharedPreferences;
@@ -13,7 +13,7 @@ import retrofit2.Retrofit;
 import retrofit2.converter.gson.GsonConverterFactory;
 
 public class ApiClient {
-    private static final String PREFS_NAME = "financas_pocket_prefs";
+    private static final String PREFS_NAME = "unieduc_financ_prefs";
     private static final String KEY_API_URL = "api_base_url";
 
     // No emulador Android, 10.0.2.2 aponta para o localhost da máquina host (Spring Boot na porta 8080)

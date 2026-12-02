@@ -1,7 +1,7 @@
-package com.unieduc.financaspocket.network;
+package com.unieduc.financ.network;
 
-import com.unieduc.financaspocket.model.Transaction;
-import com.unieduc.financaspocket.model.TransactionRequest;
+import com.unieduc.financ.model.Transaction;
+import com.unieduc.financ.model.TransactionRequest;
 
 import java.util.List;
 

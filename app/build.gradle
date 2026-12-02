@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'com.unieduc.financaspocket'
+    namespace 'com.unieduc.financ'
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.unieduc.financaspocket"
+        applicationId "com.unieduc.financ"
         minSdk 24
         targetSdk 34
         versionCode 1

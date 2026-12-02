@@ -1,4 +1,4 @@
-package com.unieduc.financaspocket.model;
+package com.unieduc.financ.model;
 
 public class CategorySummary {
     private final String category;

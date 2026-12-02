@@ -1,4 +1,4 @@
-package com.unieduc.financaspocket.model;
+package com.unieduc.financ.model;
 
 import com.google.gson.annotations.SerializedName;
 

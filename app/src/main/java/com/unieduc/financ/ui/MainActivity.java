@@ -1,4 +1,4 @@
-package com.unieduc.financaspocket.ui;
+package com.unieduc.financ.ui;
 
 import android.app.DatePickerDialog;
 import android.graphics.drawable.GradientDrawable;
@@ -27,12 +27,12 @@ import androidx.swiperefreshlayout.widget.SwipeRefreshLayout;
 import com.google.android.material.button.MaterialButton;
 import com.google.android.material.card.MaterialCardView;
 import com.google.android.material.snackbar.Snackbar;
-import com.unieduc.financaspocket.R;
-import com.unieduc.financaspocket.model.CategorySummary;
-import com.unieduc.financaspocket.model.Transaction;
-import com.unieduc.financaspocket.model.TransactionRequest;
-import com.unieduc.financaspocket.network.ApiClient;
-import com.unieduc.financaspocket.util.FinanceUtils;
+import com.unieduc.financ.R;
+import com.unieduc.financ.model.CategorySummary;
+import com.unieduc.financ.model.Transaction;
+import com.unieduc.financ.model.TransactionRequest;
+import com.unieduc.financ.network.ApiClient;
+import com.unieduc.financ.util.FinanceUtils;
 
 import java.util.ArrayList;
 import java.util.Arrays;

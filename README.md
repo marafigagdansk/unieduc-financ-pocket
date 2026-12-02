@@ -1,6 +1,6 @@
-# Finanças Simples — Pocket (Aplicativo Android em Java)
+# unieduc-financ (Aplicativo Android em Java)
 
-Aplicativo Android nativo desenvolvido em **Java** para controle financeiro pessoal, baseado na prototipagem **Finanças Simples - Mobile** (Stitch) e integrado em tempo real à mesma API REST **Spring Boot + MySQL** da aplicação web (`educ-financ`), atendendo aos requisitos da **Atividade Avaliativa A3 (UNICURITIBA)**.
+Aplicativo Android nativo desenvolvido em **Java** para controle financeiro pessoal, integrado em tempo real à mesma API REST **Spring Boot + MySQL** da aplicação web (`unieduc-financ`).
 
 ## Tecnologias Utilizadas
 
@@ -32,7 +32,7 @@ Aplicativo Android nativo desenvolvido em **Java** para controle financeiro pess
 - API **Finanças Simples (Spring Boot + MySQL)** em execução (porta padrão `8080`).
 
 ### Passo a Passo
-1. Abra a pasta `unieduc-financ-pocket` no **Android Studio** (`File > Open`).
+1. Abra a pasta `unieduc-financ` no **Android Studio** (`File > Open`).
 2. Aguarde o **Gradle Sync** baixar as dependências automaticamente.
 3. Certifique-se de que a API Spring Boot esteja rodando em `http://localhost:8080/api/transactions`.
 4. Execute o aplicativo em um **Emulador Android** (API 24+):

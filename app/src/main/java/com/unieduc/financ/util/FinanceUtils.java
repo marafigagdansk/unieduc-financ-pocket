@@ -1,9 +1,9 @@
-package com.unieduc.financaspocket.util;
+package com.unieduc.financ.util;
 
 import android.graphics.Color;
 
-import com.unieduc.financaspocket.model.CategorySummary;
-import com.unieduc.financaspocket.model.Transaction;
+import com.unieduc.financ.model.CategorySummary;
+import com.unieduc.financ.model.Transaction;
 
 import java.text.NumberFormat;
 import java.text.SimpleDateFormat;
